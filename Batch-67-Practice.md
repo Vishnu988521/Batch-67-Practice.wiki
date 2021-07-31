@@ -1,1 +1,18 @@
-Welcome to the Batch-67-Practice wiki!
+# Markdown Batch 67 Practice
+
+* Creating a Table 
+* Uploading an Image
+* Creating Link
+* Adding a table of contents
+
+##Create a table
+
+| Enrolment ID | Student Name | Marks | Grade
+
+---|---|---|---|
+
+| Vishnu |
+
+## Upload an image
+
+[Click to contact me](mailto:vishnu988521@gmail.com)
