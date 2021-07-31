@@ -1,3 +1,9 @@
+# Table of Contents
+
+[Markdown Batch 67 Practice](#Markdown-Batch-67-Practice)
+
+[Create a Table](#Create-a-table)
+
 # Markdown Batch 67 Practice
 
 * Creating a Table 
@@ -16,3 +22,7 @@
 ## Upload an image
 
 [Click to contact me](mailto:vishnu988521@gmail.com)
+
+
+
+
