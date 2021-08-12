@@ -35,10 +35,20 @@ Congratulations and welcome to your blog on WordPress...
 * Select a free blog. You may upgrade at any time.
 * Welcome email will be sent to your inbox.
 
-Upload an Image
-
+![Dashboard](https://github.com/Vishnu988521/Batch-67-Practice/blob/main/Dashboard.png)
 
 # How to Publish the blog #
+
+* Log into WordPress with your credentials.
+* On the Dashboard, find post and add new post.
+* Enter the title of the post you wish to create.
+* Now enter the content the way you want it to be.
+* Choose a feature image, when the blog appears, the thumbnail image will be along with it.
+* Select Categories and Tags.
+* You can preview your post by clicking the Preview button.
+* Once are happy with the content hit publish.
+
+
 
 
 
