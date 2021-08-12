@@ -20,12 +20,25 @@ For security reasons, choose a username that’s different from your blog addres
 * Select the Suffix of the blog, Choose free for now. You may upgrade later and review all.
 * Click the create blog button.
 
-Congratulations and welcome to your blog...
-Upload an image
+Congratulations and welcome to your blog on WordPress...
 
-
+![](https://github.com/Vishnu988521/Batch-67-Practice/blob/main/Wordpress%20theme.png)
 
 # How to create a blog #
+
+* Enter blog information - What people might assume when they visit.
+* What will your site be about, For example:- Family, kids, technology, Gadgets etc.
+* What is your primary goal of this website?
+* How comfortable are you in creating a website? Choose the most appropriate on the scale according to your knowledge.
+* Click Continue on Finish. 
+* Choose an address for your Blog. In WordPress the blog ends with home.blog For example FunFantastic.blog
+* Select a free blog. You may upgrade at any time.
+* Welcome email will be sent to your inbox.
+
+Upload an Image
+
+
+# How to Publish the blog #
 
 
 
