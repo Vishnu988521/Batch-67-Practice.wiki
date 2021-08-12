@@ -7,6 +7,8 @@
 
 [How to publish the blog](#How-to-publish-the-blog)
 
+[Contact Me](#Contact-Me)
+
 # Understanding the Wordpress #
 
 In this section, Your core for posting, editing, and growing your site.
@@ -56,4 +58,5 @@ Congratulations and welcome to your blog on WordPress...
 ![](https://github.com/Vishnu988521/Batch-67-Practice/blob/main/Publish.png)
 
 ## Still need help ##
+# Contact Me #
 [Click here to send an email to Vishnu](mailto:vishnu988521@gmail.com)
