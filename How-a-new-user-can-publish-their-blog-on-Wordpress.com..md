@@ -1,6 +1,11 @@
 ## Table of Contents ##
-| Understanding Wordpress |
-| Creating an Account |
+[Understanding Wordpress](#Understanding-Wordpress)
+
+[Creating an Account](#Creating-an-Account)
+
+[How to create a blog](#How-to-create-a-blog)
+
+[How to publish the blog](#How-to-publish-the-blog)
 
 # Understanding the Wordpress #
 
@@ -48,7 +53,7 @@ Congratulations and welcome to your blog on WordPress...
 * You can preview your post by clicking the Preview button.
 * Once are happy with the content hit publish.
 
+![](https://github.com/Vishnu988521/Batch-67-Practice/blob/main/Publish.png)
 
-
-
-
+## Still need help ##
+[Click here to send an email to Vishnu](mailto:vishnu988521@gmail.com)
