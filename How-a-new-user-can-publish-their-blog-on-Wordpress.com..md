@@ -36,7 +36,7 @@ Congratulations and welcome to your blog on WordPress...
 * Enter blog information - What people might assume when they visit.
 * What will your site be about, For example:- Family, kids, technology, Gadgets etc.
 * What is your primary goal of this website?
-* How comfortable are you in creating a website? Choose the most appropriate on the scale according to your knowledge.
+* How comfortable are you in creating a website? Choose the most appropriate number on the scale according to your knowledge.
 * Click Continue on Finish. 
 * Choose an address for your Blog. In WordPress the blog ends with home.blog For example FunFantastic.blog
 * Select a free blog. You may upgrade at any time.
@@ -53,7 +53,7 @@ Congratulations and welcome to your blog on WordPress...
 * Choose a feature image, when the blog appears, the thumbnail image will be along with it.
 * Select Categories and Tags.
 * You can preview your post by clicking the Preview button.
-* Once are happy with the content hit publish.
+* Once you are happy with the content hit publish.
 
 ![](https://github.com/Vishnu988521/Batch-67-Practice/blob/main/Publish.png)
 
